@@ -13,14 +13,14 @@ export const profile = {
   email: "", // TODO: your contact email (leave "" to hide)
   resume: "", // TODO: link to resume PDF (e.g. "resume.pdf")
   current: { company: "Elegant Technologies", what: "building their CRM" },
-  highlights: ["🏆 SIH · Rank #52", "🥇 IIT Delhi · Top 10", "📜 2× IIT Delhi certified", "🎓 B.Tech AI/ML · Bennett University"],
+  highlights: ["🏆 SIH · Rank #52", "🥇 IIT Delhi Hackathon · Top 10", "📜 2× IIT Delhi Certifications", "🎓 B.Tech AI/ML · Bennett University"],
   links: {
     github: "https://github.com/dakshchugh315-source",
     linkedin: "https://www.linkedin.com/in/daksh-chugh-5175a8439/",
   },
   about: [
     "I'm a 2nd-year B.Tech student specialising in AI & ML at Bennett University, and a developer who turns research ideas into working products. Most of my work sits where machine learning meets real users — computer-vision models with a clean interface, NLP pipelines you can talk to, and agents that make decisions under a budget.",
-    "I'm certified by IIT Delhi in both AI/ML and UI/UX, so I care as much about how a product feels as how the model scores. Today I'm building a CRM at Elegant Technologies, and on weekends you'll find me at hackathons.",
+    "I hold IIT Delhi certifications in both AI/ML and UI/UX, so I care as much about how a product feels as how the model scores. Today I'm building a CRM at Elegant Technologies, and on weekends you'll find me at hackathons.",
   ],
 };
 
@@ -29,7 +29,7 @@ export const stats = [
   { value: 52, prefix: "#", label: "Smart India Hackathon rank", sub: "Top 100 nationally" },
   { value: 10, prefix: "Top ", label: "IIT Delhi hackathon", sub: "Battle Arena problem" },
   { value: 2, suffix: "×", label: "IIT Delhi certifications", sub: "AI/ML · UI/UX" },
-  { value: 9, suffix: "+", label: "Projects shipped", sub: "AI, web & mobile" },
+  { value: 10, suffix: "+", label: "Projects shipped", sub: "AI, web & mobile" },
 ];
 
 export const achievements = [
@@ -71,6 +71,23 @@ export const projects = [
     tech: ["React", "Supabase", "PostgreSQL", "RBAC"],
     note: "Company project · private repo",
     color: "#38bdf8",
+  },
+  {
+    title: "AfterShock — Disaster Damage Intelligence",
+    badge: "Live · Deep Learning + SQL",
+    category: "Computer Vision",
+    summary:
+      "Compares before/after satellite images to classify damage for every building after a disaster, says how sure it is, and keeps the whole pipeline inside a SQL database.",
+    points: [
+      "Siamese ResNet-18 with feature-map fusion: macro-F1 0.632 on 15,812 unseen buildings across 10 disasters (107k buildings)",
+      "MC-Dropout uncertainty stored per building: answering only the surest half lifts accuracy from 73.8% to 88.6%",
+      "12-table schema with composite keys, CHECK constraints, triggers that route unsure buildings to human review, and window-function views",
+      "Checked against 5,759 CAL FIRE ground inspections: ~97% agreement on destroyed vs not, on par with human labels",
+    ],
+    tech: ["PyTorch", "PostgreSQL", "SQL", "Streamlit", "deck.gl", "Grad-CAM"],
+    repo: "https://github.com/dakshchugh315-source/AfterShock",
+    live: "https://aftershock-65s8t49dssedatgfw5zpv8.streamlit.app/",
+    color: "#f43f5e",
   },
   {
     title: "OrbitVision AI",
@@ -235,7 +252,7 @@ export const experience = [
 ];
 
 export const skills = [
-  { group: "Languages", items: ["Python", "TypeScript", "JavaScript", "Dart", "HTML/CSS", "SQL"] },
+  { group: "Languages", items: ["Python", "TypeScript", "JavaScript", "HTML/CSS", "SQL"] },
   { group: "AI / ML", items: ["TensorFlow", "Keras", "scikit-learn", "CNNs", "NLP", "Computer Vision", "AI Agents"] },
   { group: "Web & Apps", items: ["Next.js", "React", "Three.js", "Tailwind", "Flutter", "Streamlit", "CRM Systems"] },
   { group: "Design", items: ["UI / UX", "Wireframing", "Prototyping", "Design Systems"] },

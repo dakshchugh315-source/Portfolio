@@ -289,7 +289,7 @@ function initTerminal() {
     exit: () => void close(),
     sudo: (...a) => {
       if (a.join(" ") !== "hire-daksh") return `<span class="warn">nice try.</span> this incident will be reported 🚨`;
-      const steps = ["verifying SIH rank #52 ………… ", "checking IIT Delhi Top 10 …… ", "loading 2× IIT Delhi certs … ", "compiling CRM experience …… "];
+      const steps = ["verifying SIH rank #52 ………… ", "checking IIT Delhi Hackathon Top 10 ", "loading 2× IIT Delhi certs … ", "compiling CRM experience …… "];
       steps.forEach((s, i) => setTimeout(() => print(`${s}<span class="ok">✔</span>`), 350 * (i + 1)));
       setTimeout(() => print(`\n<span class="ok">ACCESS GRANTED.</span> Excellent choice 😎\nSend the offer here → ${link(profile.links.linkedin, "LinkedIn")}`), 350 * (steps.length + 1));
       return `[sudo] password for recruiter: ********`;
