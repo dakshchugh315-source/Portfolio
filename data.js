@@ -6,14 +6,14 @@
 
 export const profile = {
   name: "Daksh Chugh",
-  roles: ["AI / ML Developer", "CRM Builder @ Elegant Technologies", "UI / UX Designer", "Hackathon Competitor"],
+  roles: ["Freelance AI & Web Developer", "Computer Vision Engineer", "AI / ML Developer", "CRM Builder @ Elegant Technologies", "UI / UX Designer", "Hackathon Competitor"],
   tagline:
-    "I build intelligent systems — deepfake detectors, satellite super-resolution, autonomous agents — and right now, a CRM for Elegant Technologies.",
+    "I build computer-vision and AI products for businesses — from face recognition and satellite-image analysis to AI agents and full web apps — and I ship them live, not just as notebooks.",
   location: "India", // TODO: your city
-  email: "", // TODO: your contact email (leave "" to hide)
+  email: "dakshchugh315@gmail.com",
   resume: "", // TODO: link to resume PDF (e.g. "resume.pdf")
-  current: { company: "Elegant Technologies", what: "building their CRM" },
-  highlights: ["🏆 SIH · Rank #52", "🥇 IIT Delhi Hackathon · Top 10", "📜 2× IIT Delhi Certifications", "🎓 B.Tech AI/ML · Bennett University"],
+  current: { company: "freelance projects", what: "Open for" },
+  highlights: ["🚀 Available for freelance projects", "🏆 SIH · Rank #56", "🥇 IIT Delhi Hackathon · Top 5", "📜 2× IIT Delhi Certifications", "🎓 B.Tech AI/ML · Bennett University"],
   links: {
     github: "https://github.com/dakshchugh315-source",
     linkedin: "https://www.linkedin.com/in/daksh-chugh-5175a8439/",
@@ -26,8 +26,8 @@ export const profile = {
 
 // Big animated numbers in the Achievements section
 export const stats = [
-  { value: 52, prefix: "#", label: "Smart India Hackathon rank", sub: "Top 100 nationally" },
-  { value: 10, prefix: "Top ", label: "IIT Delhi hackathon", sub: "Battle Arena problem" },
+  { value: 56, prefix: "#", label: "Smart India Hackathon rank", sub: "Top 100 nationally" },
+  { value: 5, prefix: "Top ", label: "IIT Delhi hackathon", sub: "Battle Arena problem" },
   { value: 2, suffix: "×", label: "IIT Delhi certifications", sub: "AI/ML · UI/UX" },
   { value: 10, suffix: "+", label: "Projects shipped", sub: "AI, web & mobile" },
 ];
@@ -35,13 +35,13 @@ export const stats = [
 export const achievements = [
   {
     icon: "🏆",
-    title: "Smart India Hackathon — Rank #52",
+    title: "Smart India Hackathon — Rank #56",
     detail: "Placed inside the national Top 100. The next round is in progress.",
     live: true,
   },
   {
     icon: "🥇",
-    title: "Top 10 — IIT Delhi Hackathon",
+    title: "Top 5 — IIT Delhi Hackathon",
     detail: "Battle Arena problem statement: built an autonomous agent that competed live against other teams.",
   },
   {
@@ -57,6 +57,37 @@ export const achievements = [
 ];
 
 export const projects = [
+  {
+    title: "Hotel Laxmangarh — Online Ordering App",
+    badge: "Live · Real business",
+    category: "Full-Stack",
+    summary:
+      "A food-ordering web app built for a real hotel: guests browse the menu and order from their phone, staff manage everything from an admin panel.",
+    points: [
+      "Passwordless email-OTP login for guests and an admin panel for the menu and orders",
+      "React frontend + Express API + SQLite, kept small so it is cheap to run",
+      "Deployed on AWS Lightsail behind Caddy with HTTPS on the hotel's own domain",
+    ],
+    tech: ["React", "Node.js", "Express", "SQLite", "AWS", "Caddy"],
+    note: "Client project · private repo",
+    live: "https://hotellaxmangarh.store",
+    color: "#f59e0b",
+  },
+  {
+    title: "Long-Range Face Attendance",
+    badge: "Computer Vision · Live camera",
+    category: "Computer Vision",
+    summary:
+      "Marks attendance automatically from a CCTV or phone camera feed — people are recognised from across the room, no queue at a scanner.",
+    points: [
+      "SCRFD face detection + ArcFace embeddings (InsightFace), no training from scratch",
+      "Enrolment from ordinary photo albums: faces are auto-clustered into people",
+      "Runs on a laptop CPU with any IP camera, e.g. an old phone as the camera",
+    ],
+    tech: ["Python", "InsightFace", "OpenCV", "ArcFace"],
+    repo: "https://github.com/dakshchugh315-source/Long-Range-Face-Attendance",
+    color: "#22c55e",
+  },
   {
     title: "CRM_ETPL — Enterprise CRM",
     badge: "Live at Elegant Technologies",
@@ -106,7 +137,7 @@ export const projects = [
   },
   {
     title: "Battle Arena Hiring Agent",
-    badge: "Top 10 · IIT Delhi",
+    badge: "Top 5 · IIT Delhi",
     category: "AI Agents",
     summary:
       "An autonomous Python agent that competes in a live, credit-metered hiring market — searching, scoring, verifying and signing candidates faster than rival teams.",
@@ -207,8 +238,48 @@ export const projects = [
   },
 ];
 
+// Shown in the "Services" section for clients
+export const services = [
+  {
+    icon: "👁️",
+    title: "Computer Vision",
+    detail: "Face recognition & attendance, object detection, image classification, satellite / drone image analysis — trained on your data and wrapped in an app.",
+  },
+  {
+    icon: "🤖",
+    title: "AI Agents & Automation",
+    detail: "LLM-powered assistants, agents that act on APIs, browser and workflow automation that removes repetitive manual work.",
+  },
+  {
+    icon: "🧠",
+    title: "Custom ML Models",
+    detail: "Data cleaning, model training and evaluation with honest metrics and a clear report — PyTorch, TensorFlow, scikit-learn.",
+  },
+  {
+    icon: "🌐",
+    title: "AI-Powered Web Apps",
+    detail: "Dashboards, CRMs, ordering & booking systems with your model inside — React / FastAPI / Node, deployed on your domain with HTTPS.",
+  },
+];
+
+export const process = [
+  { step: "01", title: "Free 15-min call", detail: "You explain the problem, I suggest the simplest thing that solves it." },
+  { step: "02", title: "Fixed quote & milestones", detail: "Clear scope, price and dates up front. Pay per milestone, never all at once." },
+  { step: "03", title: "Small paid pilot", detail: "We start with one small milestone so you can judge my work with low risk." },
+  { step: "04", title: "Updates & handover", detail: "Regular progress updates in your time zone. You own all the code, plus deploy and docs." },
+];
+
 // type: "work" | "hackathon" | "education" | "certification"
 export const experience = [
+  {
+    type: "work",
+    current: true,
+    title: "Freelance AI & Web Developer",
+    org: "Independent",
+    period: "2026 – Present",
+    description:
+      "Building and deploying AI and web products for clients — including a live online-ordering app for Hotel Laxmangarh (hotellaxmangarh.store).",
+  },
   {
     type: "work",
     current: true,
@@ -221,18 +292,18 @@ export const experience = [
   {
     type: "hackathon",
     current: true,
-    title: "Rank #52 — Smart India Hackathon",
+    title: "Rank #56 — Smart India Hackathon",
     org: "Government of India · National level",
     period: "2026 · ongoing",
-    description: "Placed in the national Top 100 (rank 52). Currently competing in the next round.",
+    description: "Placed in the national Top 100 (rank 56). Currently competing in the next round.",
   },
   {
     type: "hackathon",
-    title: "Top 10 — Battle Arena Problem Statement",
+    title: "Top 5 — Battle Arena Problem Statement",
     org: "IIT Delhi Hackathon · Team Confused Devs",
     period: "2026", // TODO: exact month
     description:
-      "Designed and shipped an autonomous hiring agent that competed live against other teams in a credit-metered API market, finishing in the top 10.",
+      "Designed and shipped an autonomous hiring agent that competed live against other teams in a credit-metered API market, finishing in the top 5.",
   },
   {
     type: "certification",

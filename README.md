@@ -3,7 +3,7 @@
 Plain HTML/CSS/JS + Three.js (from CDN), with no build step.
 
 ## Features
-- 10k-particle scene that morphs per section: sphere → "DC" → "#52" → galaxy → DNA helix → torus knot → "LET'S TALK". The mouse repels particles.
+- 10k-particle scene that morphs per section: sphere → "DC" → "#56" → galaxy → DNA helix → torus knot → "LET'S TALK". The mouse repels particles.
 - Hacker terminal easter egg: press `~` or click `>_` (try `help`, `projects`, `sudo hire-daksh`)
 - Typing role rotator, scrambling headings, animated counters, 3D tilt cards, magnetic buttons, scroll progress bar
 - Mobile friendly; respects "reduce motion"
